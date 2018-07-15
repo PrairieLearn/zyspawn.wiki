@@ -24,14 +24,14 @@ zyInterface.done(()=>{
 ```
 ## TimeoutError
 ```python3
-#test.py
+#testFile.py
 def timeout():
     while True:
         pass
 ```
 ```js
-zyInterface.call("test","timeout", [], {cwd: __dirname}, (err, output)=>{
-	console.log(String(err));//ZyspawnError: Timeout on: function "timeout" in file "cool"
+zyInterface.call("testFile","timeout", [], {cwd: __dirname}, (err, output)=>{
+	console.log(String(err));//ZyspawnError: Timeout on: function "timeout" in file "testFile"
 });
 ```
 ## InternalZyspawnError
