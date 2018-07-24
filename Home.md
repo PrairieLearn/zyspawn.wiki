@@ -1,6 +1,6 @@
 # Zyspawn
-Zyspawn is a NPM package that allows the efficient execution of python code in an isolated environment
-### Use case
+Zyspawn is a NPM package that allows the efficient execution of python code in an clean environment. Currently, it is used to allow for fast execution of python code for [PrairieLearn](https://github.com/PrairieLearn/PrairieLearn). It does not allow for safe execution of code in isolated environments.
+### Example
 ```python3
 #test.py
 def add(x, y):
